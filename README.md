@@ -1,16 +1,16 @@
-# PhysGrasp — Anonymous review materials
+# PhysGrasp
 
-This repository contains the project page, selected figures, and five real-robot demonstration videos for anonymous review.
+This repository contains the project page, selected figures, and five real-robot demonstration videos for PhysGrasp.
 
-No author names, affiliations, contact information, paper PDF, personal website links, or external video channels are included.
+The materials include selected figures and five real-robot demonstrations. The full manuscript PDF is not distributed in this repository.
 
 ## Project page
 
-Open `index.html` in the anonymous website view if enabled. You may also download the archive, extract it, and open `index.html` locally.
+After GitHub Pages deployment, visit [the PhysGrasp project website](https://lxhw.github.io/review-materials/). You can also download the repository and open `index.html` locally.
 
 ## Videos
 
-All videos are silent review copies. Their supplied timing is preserved. The overview was already prepared at 3x speed; no additional acceleration has been applied. The other four clips are at 1x speed.
+All videos are silent demonstration copies. Their supplied timing is preserved. The overview was already prepared at 3x speed; no additional acceleration has been applied. The other four clips are at 1x speed.
 
 | Video | Duration | Playback represented |
 | --- | --- | --- |

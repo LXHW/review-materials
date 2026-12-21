@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PhysGrasp — Anonymous Review Materials</title>
+<title>PhysGrasp — Task-Oriented Grasping</title>
 <meta name="description" content="PhysGrasp integrates physical priors and force feasibility screening for task-oriented robotic grasping through PhysicalRAG, RankSafe, and CertGate.">
 <meta property="og:title" content="PhysGrasp: Integrating Physical Priors and Force Feasibility Screening for Task-Oriented Grasping">
 <meta property="og:description" content="Physical priors, candidate refinement, and independent force feasibility screening for task-oriented grasping.">
@@ -10,14 +10,14 @@
 
 </head><body><a class="skip-link" href="#abstract">Skip to content</a>
 <div class="paper"><main class="paper-main"><article>
-<header class="paper-header"><p class="review-label">Anonymous review materials</p><h1>PhysGrasp: Integrating Physical Priors and Force Feasibility Screening for Task-Oriented Grasping</h1>
+<header class="paper-header"><h1>PhysGrasp: Integrating Physical Priors and Force Feasibility Screening for Task-Oriented Grasping</h1>
 
 <div class="head-icons"><a class="icon-link video-link" href="#video" aria-label="Watch the demonstration video" title="Video"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="5" width="28" height="22" rx="6" fill="currentColor"/><path d="m13 11 9 5-9 5z" fill="white"/></svg></a></div></header>
 <section id="abstract" class="abstract-section" aria-labelledby="abstract-title"><h2 id="abstract-title">Abstract</h2><p class="post-abstract">Task-oriented grasping is essential for robotic operations such as tool use and object handover. However, most studies select grasp poses by matching task semantics with object geometry while overlooking the strong coupling between local contact conditions and the deliverable force range of the device, increasing the risk of compressive damage or slip. To address this, we propose PhysGrasp, a framework combining physical-prior-guided candidate refinement with force feasibility screening to jointly select a grasp pose and device command satisfying both task requirements and physical constraints. First, we introduce PhysicalRAG, a physical-prior retrieval-augmented generation method that retrieves relevant rules from a knowledge graph and uses a large language model to complete missing attributes for unseen objects, providing a shared physical prior. Second, we design RankSafe to refine task compatibility scores using physical and class-prototype semantic residuals and to predict target gripping forces from conditions observable before execution. Finally, we develop CertGate for independent pre-execution physical admission, using external force calibration and admissible-force intervals with Clopper–Pearson lower bounds to screen feasible device commands, reducing the false admission rate and improving the conjunctive task-and-physical success rate. On the TaskGrasp dataset, PhysGrasp improves task and class mAP over state-of-the-art methods by 2.43% and 1.64%, respectively. On Franka, it outperforms the strongest baseline by 10.00% in task success rate and 26.25% in conjunctive task-and-physical success rate, while still exceeding the CertGate-equipped baseline by 8.75%. Further experiments on AUBO-i5 and TRON 2 demonstrate that the physical-prior-guided candidate refinement in PhysGrasp generalizes across robot platforms.</p></section>
 <section id="video" class="video-section" aria-labelledby="video-title">
 <h2 id="video-title"><a id="video-heading-link" href="assets/video/01-overview-3x.mp4">Video</a></h2>
 <div class="video-container" id="video-container" data-video-key="overview"><video id="demo-video" controls muted playsinline preload="metadata" poster="assets/images/video-poster.jpg" aria-label="PhysGrasp demonstration, 3× speed, approximately 77 seconds"><source src="assets/video/01-overview-3x.mp4" type="video/mp4">Your browser does not support embedded video. <a href="assets/video/01-overview-3x.mp4">Download the demonstration.</a></video></div>
-<p class="video-caption">Real-robot demonstrations on Franka, AUBO-i5, and TRON 2. Shown at 3× speed. Audio omitted for anonymous review.</p></section>
+<p class="video-caption">Real-robot demonstrations on Franka, AUBO-i5, and TRON 2. Shown at 3× speed. Audio omitted.</p></section>
 <div class="post-content">
 <section id="overview" aria-labelledby="overview-title"><h2 id="overview-title">Overview of our PhysGrasp framework</h2>
 <p>PhysGrasp jointly selects a grasp pose and a device command that satisfy task requirements and physical constraints. It combines a shared physical prior, candidate score refinement, and independent pre-execution force feasibility screening.</p>
@@ -41,4 +41,4 @@
 </div><p class="case-note">The cross-platform evaluation in the paper uses the configuration without CertGate (w/o Gate).</p></section>
 <section id="results" aria-labelledby="results-title"><h2 id="results-title">Results at a glance</h2>
 <p>On Franka, PhysGrasp achieves <strong>83.75% task success</strong> and <strong>77.50% conjunctive task-and-physical success</strong> over 80 planned requests. On TaskGrasp, it reaches 76.41% task mAP under held-out tasks and 83.68% class mAP under held-out classes.</p></section>
-</div></article><footer><p>PhysGrasp — Anonymous review materials</p><p class="footer-links"><a href="#video">Video</a><a href="#">Back to top ↑</a></p></footer></main></div></body></html>
+</div></article><footer><p>PhysGrasp</p><p class="footer-links"><a href="#video">Video</a><a href="#">Back to top ↑</a></p></footer></main></div></body></html>
